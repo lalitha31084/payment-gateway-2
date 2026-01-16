@@ -1,5 +1,8 @@
 # Production-Ready Asynchronous Payment Gateway
 
+- **Author:** Beri Lalitha Devi
+- **Roll:** 23A91A6108
+
 ## 🚀 Deployment
 1. **Infrastructure**: Start Docker services via `docker-compose up -d`.
 2. **Setup**: Run `npm install` and `npm run build:sdk`.
